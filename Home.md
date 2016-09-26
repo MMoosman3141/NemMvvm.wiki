@@ -61,6 +61,7 @@ For example:
 The Command object is a generic implementation of ICommand allowing you to specify an action to take, and a method to check if the action can be executed.  It also allows you to specify Commands with the SetProperty handling described above to allow the Command to be checked if the property changes.
 
 For example:
+
     public class CommandExecution : NotifyPropertyChanged {
       private Command _browseCommand;
       private bool _allowBrowse = false;
