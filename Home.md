@@ -8,6 +8,7 @@ There are 2 parts:
 NotifyPropertyChanged is a class inheriting from INotifyPropertyChanged.  You can use it to avoid the need to create your own method for raising a notification message.
 
 There are basically 2 methods available from this class:
+
 1. SetProperty - Use this method within a property to set a field value, and raise the notification message for the property, if the property values changes (if setting the value to the same existing value the notification message is not raised.)
 
 2. RaisePropertyChanged - Use this method if you need to raise the notification message for a property outside of the properties Set method itself.
